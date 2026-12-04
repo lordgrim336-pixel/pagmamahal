@@ -94,11 +94,13 @@
     "wholeSubdivision": false,
     "note": "",
     "visitor": "6f8d948c2ee2fbe7033d331c",
-    "status": "pending",
+    "status": "rejected",
     "reasons": [
       "The current pin is an earlier verified fix.",
       "This property already had a fix in the last 30 days."
     ],
-    "at": "2026-11-20T08:28:42.407Z"
+    "at": "2026-11-20T08:28:42.407Z",
+    "reviewedBy": "claude",
+    "review": "The reported spot is about 5 m from the existing verified pin (same visitor's earlier fix), which is within GPS noise and gives no evidence for a move."
   }
 ]
